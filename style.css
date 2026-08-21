@@ -55,6 +55,6 @@ body {
 @media (max-width: 600px) {
   .navbar {
     flex-direction: column;
-    width: auto;
+    width: 100%;
   }
 }
