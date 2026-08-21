@@ -16,7 +16,6 @@ body {
   align-items: center;
   padding: 15px 30px;
   z-index: 1000; /* အခြား element တွေရဲ့ အပေါ်မှာ အမြဲရှိနေစေရန် */
-  box-sizing: boder-box;
 }
 
 .logo {
@@ -59,4 +58,4 @@ body {
     align-items: center;
     gap: 15px;
   }
-}nav
+}
