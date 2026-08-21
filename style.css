@@ -44,10 +44,17 @@ body {
   background-color: #555;
   border-radius: 4px;
 }
-
 /* Content အတွက် နေရာချန်ခြင်း */
 .content {
   margin-top: 80px; /* Navbar က ကွယ်မသွားစေရန် အပေါ်မှ နေရာချန်ရပါမယ် */
   height: auto; /* စမ်းသပ်ရန် စာမျက်နှာကို အရှည်ကြီး လုပ်ထားခြင်း */
   padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px
+    padding: 15px;
+  }
 }
