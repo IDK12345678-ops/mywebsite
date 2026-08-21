@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Navigation Bar တစ်ခုလုံးကို အပေါ်မှာ ကပ်ထားခြင်း */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 98%;
+  background-color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  z-index: 1000; /* အခြား element တွေရဲ့ အပေါ်မှာ အမြဲရှိနေစေရန် */
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+/* <a> နှင့် <button> ကို ပုံစံတူအောင် ပြုလုပ်ခြင်း */
+.nav-links a, .nav-links button {
+  color: white;
+  text-decoration: none;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+.nav-links a:hover, .nav-links button:hover {
+  background-color: #555;
+  border-radius: 4px;
+}
+
+/* Content အတွက် နေရာချန်ခြင်း */
+.content {
+  margin-top: 80px; /* Navbar က ကွယ်မသွားစေရန် အပေါ်မှ နေရာချန်ရပါမယ် */
+  height: auto; /* စမ်းသပ်ရန် စာမျက်နှာကို အရှည်ကြီး လုပ်ထားခြင်း */
+  padding: 20px;
+}
