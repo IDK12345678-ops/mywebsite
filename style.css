@@ -54,7 +54,9 @@ body {
 
 @media (max-width: 600px) {
   .navbar {
+    display: flex;
     flex-direction: column;
-    width: 100%;
+    align-items: center;
+    gap: 15px;
   }
-}
+}nav
